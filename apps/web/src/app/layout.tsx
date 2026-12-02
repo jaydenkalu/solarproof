@@ -1,5 +1,7 @@
+// #481 unsupported-browser landing page.
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
+import { headers } from 'next/headers'
 import './globals.css'
 import { Providers } from './providers'
 import { Navbar } from '@/components/navbar'
